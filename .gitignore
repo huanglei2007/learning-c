@@ -53,3 +53,12 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# C++ build artifacts
+build/
+cmake-build-*/
+.vs/
+*.obj
+*.pdb
+*.ilk
+a.out
